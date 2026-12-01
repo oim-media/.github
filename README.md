@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://oim.media" target="_blank" rel="noopener noreferrer">
-    <img src="https://raw.githubusercontent.com/oim-media/.github/main/brand-assets/oim-hero-specimen.png" alt="Object Interactive Media - Light needs no translation" width="720" />
+    <img src="https://raw.githubusercontent.com/oim-media/.github/main/brand-assets/github-oim-1280x640.png" alt="OIM — Interactive images that speak every language" width="760" />
   </a>
 </p>
 
@@ -36,9 +36,11 @@
 
 ## Programs & Recognition
 
-- Member of the **NVIDIA Inception Program**
-
-<a href="https://origintech.live/products/oim" target="_blank" rel="noopener noreferrer"><img src="https://origintech.live/badge.svg" alt="OIM — featured on Origin Tech" width="200" height="44"></a>
+<p>
+  <a href="https://www.nvidia.com/startups/" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/oim-media/.github/main/brand-assets/nvidia-inception-badge.svg" alt="NVIDIA Inception Program Member" height="44" /></a>
+  &nbsp;
+  <a href="https://origintech.live/products/oim" target="_blank" rel="noopener noreferrer"><img src="https://origintech.live/badge.svg" alt="OIM — featured on Origin Tech" width="200" height="44" /></a>
+</p>
 
 ## Support & License
 
