@@ -1,24 +1,12 @@
 # OIM Media
 
+[![OIM 2.0 Parity](https://img.shields.io/badge/OIM%202.0%20parity-48%2F48%20vectors%20(100%25)-10b981)](https://github.com/oim-media/oim)
+
 **OIM (Object Interactive Media)** is an open specification and cross-platform ecosystem for decoupled, signed, and multilingual visual media. Every `.oim.png` file keeps a standard PNG fallback while storing live, accessible typography, vector geometries, animations, palettes, and translations inside metadata verified locally by compliant viewers.
 
 <p align="center">
   <a href="https://oim.media" target="_blank" rel="noopener noreferrer">
     <img src="https://raw.githubusercontent.com/oim-media/.github/main/brand-assets/github-oim-1280x640.png" alt="OIM — Interactive images that speak every language" width="760" />
-  </a>
-</p>
-
-## See OIM Native in Action
-
-<p align="center">
-  <a href="https://github.com/oim-media/oim-native">
-    <img src="https://raw.githubusercontent.com/oim-media/oim-native/main/assets/demo-store.gif" alt="Animated OIM poster switching languages natively with zero WebView at 7.7 ms per frame" width="760" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/oim-media/oim-native">
-    <img src="https://raw.githubusercontent.com/oim-media/oim-native/main/assets/demo-parity.png" alt="OIM 2.0 48/48 visual parity between Web and Native Rust/C/.NET/Python" width="760" />
   </a>
 </p>
 
