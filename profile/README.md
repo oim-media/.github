@@ -8,12 +8,26 @@
   </a>
 </p>
 
+## See OIM Native in Action
+
+<p align="center">
+  <a href="https://github.com/oim-media/oim-native">
+    <img src="https://raw.githubusercontent.com/oim-media/oim-native/main/assets/demo-store.gif" alt="Animated OIM poster switching languages natively with zero WebView at 7.7 ms per frame" width="760" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/oim-media/oim-native">
+    <img src="https://raw.githubusercontent.com/oim-media/oim-native/main/assets/demo-parity.png" alt="OIM 2.0 48/48 visual parity between Web and Native Rust/C/.NET/Python" width="760" />
+  </a>
+</p>
+
 ## Repositories
 
 | Repository | Purpose |
 |---|---|
 | [`oim-media/oim`](https://github.com/oim-media/oim) | Open specification, conformance vectors, CLI, `<oim-player>`, React & Markdown packages, Rust/Flutter/Android SDKs, and native viewers. |
-| [`oim-media/oim-native`](https://github.com/oim-media/oim-native) | Native PC/systems SDK: pure-Rust CPU renderer (`oim-render`) and C ABI (`liboim` + `oim.h`) for C, C++, C#, Swift, Python, and game engines (zero WebView). |
+| [`oim-media/oim-native`](https://github.com/oim-media/oim-native) | Native PC/systems SDK: pure-Rust CPU renderer (`oim-render`), C ABI (`liboim` + `oim.h`), `.NET` (`OimMedia.Native`), and Python (`oim-render`) — 48/48 OIM 2.0 parity, zero WebView. |
 | [`oim-media/mcp`](https://github.com/oim-media/mcp) | Official MCP Registry manifest and documentation for the remote OIM Model Context Protocol server (`https://mcp.oim.media/mcp`). |
 | [`oim-media/antigravity-plugin`](https://github.com/oim-media/antigravity-plugin) | Official Google Antigravity plugin with MCP connector and design skills. |
 | [`oim-media/penpot-plugin`](https://github.com/oim-media/penpot-plugin) | Export Penpot designs as interactive, multilingual `.oim.png` images. |
@@ -26,10 +40,12 @@
 | Registry | Packages / Artifacts |
 |---|---|
 | `npm` | [`@oim-media/player-oim`](https://www.npmjs.com/package/@oim-media/player-oim), [`@oim-media/react`](https://www.npmjs.com/package/@oim-media/react), [`@oim-media/remark-oim`](https://www.npmjs.com/package/@oim-media/remark-oim), [`@oim-media/core`](https://www.npmjs.com/package/@oim-media/core), [`@oim-media/spec`](https://www.npmjs.com/package/@oim-media/spec), [`@oim-media/cli`](https://www.npmjs.com/package/@oim-media/cli) |
+| `crates.io` | [`oim-media`](https://crates.io/crates/oim-media), [`oim-render`](https://crates.io/crates/oim-render) |
+| `NuGet` | [`OimMedia.Native`](https://www.nuget.org/packages/OimMedia.Native) |
+| `PyPI` | [`oim-render`](https://pypi.org/project/oim-render/) |
 | `pub.dev` | [`oim_flutter`](https://pub.dev/packages/oim_flutter) |
-| `crates.io` | [`oim-media`](https://crates.io/crates/oim-media) |
 | `Maven Central` | [`media.oim:oim-sdk`](https://central.sonatype.com/artifact/media.oim/oim-sdk) |
-| `GitHub Releases` | [Native desktop & mobile viewers](https://github.com/oim-media/oim/releases) · [`liboim` C/C++/C# binaries + `oim.h`](https://github.com/oim-media/oim-native/releases) |
+| `GitHub Releases` | [Native desktop & mobile viewers](https://github.com/oim-media/oim/releases) · [`liboim` C/C++/C#/Python binaries + `oim.h`](https://github.com/oim-media/oim-native/releases) |
 
 ## Links
 
